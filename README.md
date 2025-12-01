@@ -31,6 +31,6 @@ Clone the repository:
 ```bash
 git clone https://github.com/YOUR_USERNAME/mini-shell-python.git
 cd mini-shell-python
+```
 
-git clone https://github.com/YOUR_USERNAME/mini-shell-python.git
-cd mini-shell-python
+Install dependencies (optional):
